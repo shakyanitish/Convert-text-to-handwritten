@@ -50,6 +50,3 @@ Hi, my name is Nitish Shakya. I am a boy.
 Output:
 <img width="790" height="374" alt="image" src="https://github.com/user-attachments/assets/e8ae4575-e34d-4428-b083-d4a47ef522c5" />
 
-
-vbnet
-Copy code
